@@ -1,0 +1,9 @@
+const express = require("express");
+const router = express.Router();
+const notificationController = require("../controllers/notificationController");
+
+router.post("/", notificationController.sendNotification);
+
+router.get("/user/:userId", notificationController.getUserNotifications);
+
+module.exports = router;
